@@ -113,7 +113,6 @@ The following questions were explored in the project. Findings below reflect the
 
 ## Repository structure
 
-
 Netflix-PowerBI-Analysis/
 ├── Dashboard/
 │   └── Netflix-project.pbix
@@ -121,7 +120,6 @@ Netflix-PowerBI-Analysis/
 │   └── Netflix.xlsx
 ├── netflix-screenshot.png
 └── README.md
-
 
 ## How to view the project
 
@@ -137,9 +135,9 @@ Netflix-PowerBI-Analysis/
 * Explored content, rating, voting, runtime, and certification patterns.
 * Practised translating analytical questions into dashboard visuals and findings.
 
-
-## Dashboard Preview
-
 ## Dashboard Preview
 
 ![Netflix Power BI Dashboard](netflix-screenshot.png)
+
+
+
