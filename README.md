@@ -132,3 +132,7 @@ Netflix_PowerBI_GitHub_Project/
 - Used a calculated column to create a custom ranking score.
 - Explored content, rating, voting, runtime, and certification patterns.
 - Practised translating analytical questions into dashboard visuals and findings.
+
+## Dashboard Preview
+
+![Netflix Power BI Dashboard](Screenshots/Netflix_Dashboard.png)
