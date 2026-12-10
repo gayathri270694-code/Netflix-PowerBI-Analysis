@@ -140,4 +140,6 @@ Netflix-PowerBI-Analysis/
 
 ## Dashboard Preview
 
+## Dashboard Preview
+
 ![Netflix Power BI Dashboard](netflix-screenshot.png)
