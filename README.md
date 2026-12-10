@@ -113,6 +113,7 @@ The following questions were explored in the project. Findings below reflect the
 
 ## Repository structure
 
+```text
 Netflix-PowerBI-Analysis/
 ├── Dashboard/
 │   └── Netflix-project.pbix
@@ -120,6 +121,7 @@ Netflix-PowerBI-Analysis/
 │   └── Netflix.xlsx
 ├── netflix-screenshot.png
 └── README.md
+```
 
 ## How to view the project
 
