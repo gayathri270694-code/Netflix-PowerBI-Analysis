@@ -24,7 +24,7 @@ An interactive Microsoft Power BI dashboard built to explore Netflix movies and 
 2. Removed the `Index ID` column because it was not required for the analysis.
 3. Created a calculated column named `ScoreRating`:
 
-   `ScoreRating = \\\[IMDb\\\_score] \\\* \\\[IMDb\\\_votes]`
+   ScoreRating=[IMDb_score]*[IMDb_votes]
 
    This is a custom vote-weighted ranking score used for the relevant title comparison. It is not an official IMDb rating and should not be interpreted as one. Because it multiplies score by vote count, titles with more votes can receive larger values.
 
