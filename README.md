@@ -115,7 +115,9 @@ The following questions were explored in the project. Findings below reflect the
 
 Netflix-PowerBI-Analysis/
 ├── Dashboard/
+│   └── Netflix-project.pbix
 ├── Dataset/
+│   └── Netflix.xlsx
 ├── netflix-screenshot.png
 └── README.md
 
