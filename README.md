@@ -82,7 +82,7 @@ The following questions were explored in the project. Findings below reflect the
 
 10. **What is the year with the highest average runtime?**
 
-    * 1963. 
+    * 1963 
 11. **Which age certifications have the best ratings by content type?**
 
     * Movies: PG-13, NC-17, and G.
